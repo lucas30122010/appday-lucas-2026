@@ -845,3 +845,197 @@ h4 {
     }
 }
 
+/* SEÇÃO DE VÍDEO */
+.secao-video {
+    padding: 60px 0;
+    background-color: #f1f1f1;
+}
+
+/* Título do vídeo */
+.secao-video .titulo {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* Texto abaixo do título */
+.texto-video {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* Caixa do vídeo */
+.video-container {
+    max-width: 850px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Vídeo */
+.video-container video {
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+}
+
+/* FINAL - O ÚLTIMO MINUTO */
+.ultimo-minuto {
+    background: #04180f;
+    color: white;
+    overflow: hidden;
+}
+
+.campo-final {
+    position: relative;
+    min-height: 570px;
+    padding: 80px 0;
+
+    background: repeating-linear-gradient(
+        90deg,
+        #07351d 0px,
+        #07351d 100px,
+        #084323 100px,
+        #084323 200px
+    );
+}
+
+/* Linhas do campo */
+.campo-final::before {
+    content: "";
+    position: absolute;
+    inset: 25px;
+    border: 2px solid rgba(190, 255, 207, 0.25);
+    border-radius: 20px;
+}
+
+.linha-meio {
+    position: absolute;
+    top: 25px;
+    bottom: 25px;
+    left: 50%;
+    width: 2px;
+    background: rgba(190, 255, 207, 0.25);
+}
+
+.circulo-meio {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 2px solid rgba(190, 255, 207, 0.25);
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Conteúdo */
+.conteudo-final {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.etiqueta-final {
+    display: inline-block;
+    background: #a8ffbf;
+    color: #07351d;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 900;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.conteudo-final h2 {
+    font-size: clamp(42px, 7vw, 82px);
+    font-weight: 900;
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.conteudo-final h2 span {
+    color: #a8ffbf;
+}
+
+.conteudo-final p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #d2e7d7;
+}
+
+/* Placar infinito */
+.placar-final {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 35px 0;
+}
+
+.placar-final div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.placar-final small {
+    color: #a8ffbf;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.placar-final strong {
+    font-size: 55px;
+    line-height: 1.2;
+}
+
+.placar-divisor {
+    font-size: 40px;
+    color: #a8ffbf;
+}
+
+/* Botão */
+.btn-final {
+    background: #a8ffbf;
+    color: #07351d;
+    border-radius: 30px;
+    padding: 13px 28px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-final:hover {
+    background: white;
+    color: #07351d;
+    transform: translateY(-4px);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+
+    .campo-final {
+        min-height: 520px;
+        padding: 70px 0;
+    }
+
+    .conteudo-final p {
+        font-size: 16px;
+    }
+
+    .placar-final {
+        gap: 20px;
+    }
+
+    .placar-final strong {
+        font-size: 45px;
+    }
+}
+
+
+
